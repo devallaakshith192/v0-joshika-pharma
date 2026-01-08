@@ -50,7 +50,7 @@ function HeaderComponent() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Image
-              src="/joshika-logo.svg"
+              src="/joshika-logo.png"
               alt="Joshika Pharma Logo"
               width={48}
               height={48}
